@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release/
+.env
+.env.*
+!.env.example
+data/
+.DS_Store
+.openai/hosting.json
+public/noto-sc.ttf
+public/.noto-sc-*.tmp
